@@ -5,10 +5,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/AbstractMechanic.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/Mechanic.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/Priority.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/ItemManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/listener/WorldListener.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/mixin/EntityAttackDamageMixin.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/assets/yalda-items/icon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/fabric.mod.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/yalda-items.mixins.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/build.gradle.kts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/YaldaItems.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/YaldaItems.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,20 +44,20 @@
               <path>
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
                 <item name="yalda-items" type="f1a62948:ProjectNode" />
-                <item name="fabric-26.3" type="2d1252cf:ModuleNode" />
+                <item name="fabric-26.1.2" type="2d1252cf:ModuleNode" />
               </path>
               <path>
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
                 <item name="yalda-items" type="f1a62948:ProjectNode" />
-                <item name="fabric-26.3" type="2d1252cf:ModuleNode" />
+                <item name="fabric-26.1.2" type="2d1252cf:ModuleNode" />
                 <item name="Tasks" type="e4a08cd1:TasksNode" />
               </path>
               <path>
                 <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
                 <item name="yalda-items" type="f1a62948:ProjectNode" />
-                <item name="fabric-26.3" type="2d1252cf:ModuleNode" />
+                <item name="fabric-26.1.2" type="2d1252cf:ModuleNode" />
                 <item name="Tasks" type="e4a08cd1:TasksNode" />
-                <item name="build" type="c8890929:TasksNode$1" />
+                <item name="fabric" type="c8890929:TasksNode$1" />
               </path>
             </expand>
             <select />
@@ -64,9 +69,9 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Enum" />
         <option value="Interface" />
         <option value="Class" />
-        <option value="Enum" />
       </list>
     </option>
   </component>
@@ -81,6 +86,9 @@
   &quot;fromUser&quot;: false
 }</component>
   <component name="ProjectId" id="3NEkI8sZGfNs1F2jkDubC5fclmK" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -89,8 +97,11 @@
   "keyToString": {
     "Gradle./home/nothingx-x/IdeaProjects/YaldaItems/fabric-26.1.2 [wrapper].executor": "Run",
     "Gradle.YaldaItems [:fabric-26.1.2:build].executor": "Run",
+    "Gradle.YaldaItems [:fabric-26.1.2:genSources].executor": "Run",
     "Gradle.YaldaItems [:fabric-26.3:build].executor": "Run",
+    "Gradle.YaldaItems [genCommonSourcesWithVineflower].executor": "Run",
     "Gradle.YaldaItems.executor": "Run",
+    "Gradle.fabric-26.1.2 build.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -101,7 +112,7 @@
     "jdk.selected.JDK": "graalvm-ce-25",
     "jdk.selected.com.intellij.ui.dsl.builder.impl.RowImpl.sdk": "21",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/nothingx-x/IdeaProjects/YaldaItems/fabric-26.3",
+    "last_opened_file_path": "/home/nothingx-x/IdeaProjects/YaldaItems/fabric-26.1.2/src/main/resources",
     "node.js.detected.package.jshint": "true",
     "node.js.selected.package.jshint": "",
     "nodejs_package_manager_path": "npm",
@@ -119,6 +130,7 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/fabric-26.1.2/src/main/resources" />
       <recent name="$PROJECT_DIR$/fabric-26.3" />
       <recent name="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems" />
     </key>
@@ -128,7 +140,7 @@
       <command value="gradle --refresh-dependencies" />
     </option>
   </component>
-  <component name="RunManager" selected="Gradle.YaldaItems [:fabric-26.1.2:build]">
+  <component name="RunManager" selected="Gradle.fabric-26.1.2 build">
     <configuration name="YaldaItems [:fabric-26.1.2:build]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
       <ExternalSystemSettings>
         <option name="executionName" />
@@ -141,6 +153,31 @@
         <option name="taskNames">
           <list>
             <option value=":fabric-26.1.2:build" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <ExternalSystemDebugDisabled>false</ExternalSystemDebugDisabled>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <GradleProfilingDisabled>false</GradleProfilingDisabled>
+      <GradleCoverageDisabled>false</GradleCoverageDisabled>
+      <method v="2" />
+    </configuration>
+    <configuration name="YaldaItems [:fabric-26.1.2:genSources]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":fabric-26.1.2:genSources" />
           </list>
         </option>
         <option name="vmOptions" />
@@ -338,6 +375,7 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Gradle.YaldaItems [:fabric-26.1.2:genSources]" />
         <item itemvalue="Gradle.YaldaItems [:fabric-26.1.2:build]" />
         <item itemvalue="Gradle.YaldaItems [:fabric-26.3:build]" />
         <item itemvalue="Gradle.YaldaItems" />

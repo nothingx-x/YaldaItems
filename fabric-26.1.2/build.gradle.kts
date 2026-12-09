@@ -19,14 +19,14 @@ loom {
     mods {
         register("yalda-items") {
             sourceSet(sourceSets.main.get())
-            sourceSet(sourceSets.getByName("client"))
+//            sourceSet(sourceSets.getByName("client"))
         }
     }
 }
 
 fabricApi {
     configureDataGeneration {
-        client = true
+        client = false
         modId = "yalda-items"
     }
 }
