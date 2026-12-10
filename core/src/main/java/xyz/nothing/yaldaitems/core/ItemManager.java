@@ -1,6 +1,6 @@
 package xyz.nothing.yaldaitems.core;
 
 
-public interface ItemManager<I> {
-    YaldaItem<I> findYaldaItem(I itemStack);
+public interface ItemManager<I,S> {
+    YaldaItem<S> findYaldaItem(I itemStack);
 }

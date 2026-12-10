@@ -6,6 +6,7 @@ import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import xyz.nothing.yaldaitems.item.builtin.Anar;
 import xyz.nothing.yaldaitems.listener.GreetingListener;
 import xyz.nothing.yaldaitems.listener.WorldListener;
 import xyz.nothing.yaldaitems.manager.ItemManagerImpl;
@@ -28,6 +29,11 @@ public class YaldaItems implements ModInitializer {
         LOGGER.info("Hello Yalda Items!");
         ItemRegistry itemRegistry = new ItemRegistry();
         ItemManagerImpl itemManager = new ItemManagerImpl(itemRegistry);
+
+        itemRegistry.register(new Anar().build());
+        // ItemGroup.modifyEntriesEvent(CreativeModeTabs.INGREDIENTS).register(entries -> {
+        // entries.add(ModItems.MY_CUSTOM_ITEM);
+        // });
 
         YaldaComponents.initialize();
         itemManager.initialize();

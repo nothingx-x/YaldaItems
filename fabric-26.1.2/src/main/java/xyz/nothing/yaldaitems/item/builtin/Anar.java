@@ -8,7 +8,8 @@ import xyz.nothing.yaldaitems.item.YaldaItemFabricImpl;
 public class Anar implements Builder<YaldaItemFabric> {
     @Override
     public YaldaItemFabric build() {
-        YaldaItemFabric yaldaItem = new YaldaItemFabricImpl();
-        return yaldaItem;
+        YaldaItemFabric item = new YaldaItemFabricImpl("anar");
+        item.setDisplayName("&cAnar");
+        return item;
     }
 }
