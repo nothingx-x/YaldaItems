@@ -2,9 +2,11 @@ package xyz.nothing.yaldaitems;
 
 import net.fabricmc.api.ModInitializer;
 
+import net.fabricmc.fabric.api.entity.event.v1.ServerPlayerEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.fabricmc.fabric.api.event.player.AttackEntityCallback;
 import net.fabricmc.fabric.api.event.player.UseItemCallback;
+import net.minecraft.commands.Commands;
 import net.minecraft.resources.Identifier;
 
 import net.minecraft.server.level.ServerLevel;
@@ -16,6 +18,7 @@ import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Mob;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import xyz.nothing.yaldaitems.listener.GreetingListener;
 import xyz.nothing.yaldaitems.listener.WorldListener;
 
 import java.time.Duration;
@@ -42,6 +45,7 @@ public class YaldaItems implements ModInitializer {
         LOGGER.info("Hello Yalda Items!");
 
         ServerTickEvents.END_SERVER_TICK.register(new WorldListener());
+        ServerPlayerEvents.JOIN.register(new GreetingListener());
     }
 
     public static Identifier id(String path) {

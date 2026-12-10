@@ -38,6 +38,8 @@ dependencies {
 
     // Fabric API. This is technically optional, but you probably want it anyway.
     implementation("net.fabricmc.fabric-api:fabric-api:${project.property("fabric_api_version")}")
+
+    implementation(project(":core"))
 }
 
 tasks.processResources {

@@ -4,16 +4,17 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/ItemManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/listener/WorldListener.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/mixin/EntityAttackDamageMixin.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/assets/yalda-items/icon.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/fabric.mod.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/yalda-items.mixins.json" afterDir="false" />
+    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Add world night effects, Add polar bear damage mixin">
+      <change afterPath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/ItemUseMechanic.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/data/YaldaWorldData.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/listener/GreetingListener.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/manager/ItemManagerImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/mechanic/ItemUseMechanicFabric.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/Mechanic.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/Mechanic.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/fabric-26.1.2/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/build.gradle.kts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/YaldaItems.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/YaldaItems.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/fabric.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/fabric.mod.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -117,7 +118,7 @@
     "node.js.selected.package.jshint": "",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "preferences.pluginManager"
+    "settings.editor.selected.configurable": "settings.json.schema"
   },
   "keyToStringList": {
     "jdk.preference.JDK": [
@@ -413,6 +414,10 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Add world night effects, Add polar bear damage mixin" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add world night effects, Add polar bear damage mixin" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

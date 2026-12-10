@@ -2,14 +2,14 @@
 	"schemaVersion": 1,
 	"id": "yalda-items",
 	"version": "${version}",
-	"name": "Yalda Items",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "§cYalda Items",
+	"description": "A modpack that adds Yalda night (an Iranian holiday) items into your game.",
 	"authors": [
 		"nothingx-x"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/nothingx-x/YaldaItems"
 	},
 	"license": "",
 	"icon": "assets/yalda-items/icon.png",
