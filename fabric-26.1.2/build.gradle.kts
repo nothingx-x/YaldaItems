@@ -69,6 +69,9 @@ tasks.jar {
     val projectName = project.name
     inputs.property("projectName", projectName)
 
+    from(project(":core").sourceSets.main.get().output) {
+    }
+
     from("LICENSE") {
         rename { "${it}_$projectName" }
     }

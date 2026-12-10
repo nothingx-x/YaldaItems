@@ -13,7 +13,7 @@ public class YaldaWorldData extends SavedData {
 
     public static Codec<YaldaWorldData> CODEC = RecordCodecBuilder.create(instance ->
         instance.group(
-                Codec.BOOL.fieldOf("greeted").forGetter(data -> data.greeted)
+                Codec.BOOL.fieldOf("greeted").forGetter(YaldaWorldData::isGreeted)
         ).apply(instance,(greeted) -> {
             YaldaWorldData data = new YaldaWorldData();
             data.setGreeted(greeted);
@@ -22,7 +22,7 @@ public class YaldaWorldData extends SavedData {
     );
 
     public static final SavedDataType<YaldaWorldData> TYPE = new SavedDataType<>(
-            YaldaItems.id("yaldaitems_data"), // File name: yaldaitems_data.dat
+            YaldaItems.id("yaldaworld_data"), // File name: yaldaworld_data.dat
             YaldaWorldData::new, // Supplier for a new instance if none exists
             CODEC,               // The Codec from above
             null                 // DataFixer, not needed here

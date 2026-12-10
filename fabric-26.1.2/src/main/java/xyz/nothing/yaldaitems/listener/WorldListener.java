@@ -35,11 +35,10 @@ public class WorldListener implements ServerTickEvents.EndTick {
         }
         lastWorldCheck.set(System.currentTimeMillis());
 
-        LOGGER.info("Running into night listener");
         ServerLevel overworld = server.overworld();
 
         long timeOfDay = Math.floorMod(overworld.getOverworldClockTime(), 24000L);
-        LOGGER.info("time of the day {}", timeOfDay);
+
         boolean isNight = timeOfDay >= 13000L && timeOfDay < 23000L;
         long remainingUntilNightEnds = 24000L - (timeOfDay % 24000L);
 

@@ -1,15 +1,20 @@
 {
-	"required": true,
-	"package": "xyz.nothing.yaldaitems.mixin",
-	"compatibilityLevel": "JAVA_25",
-	"mixins": [
-		"ExampleMixin",
-		"EntityAttackDamageMixin"
-	],
-	"injectors": {
-		"defaultRequire": 1
-	},
-	"overwrites": {
-		"requireAnnotations": true
+  "required": true,
+  "package": "xyz.nothing.yaldaitems.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "EntityAttackDamageMixin",
+    "ExampleMixin",
+    "ItemFinishUsingMixin",
+    "MobSpawnMixin",
+    "MobTargetSelectorAccessor",
+    "SnowballDamageMixin",
+    "SnowGolemAggressionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
 	}
 }

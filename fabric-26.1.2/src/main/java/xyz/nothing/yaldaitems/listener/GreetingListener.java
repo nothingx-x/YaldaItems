@@ -14,22 +14,21 @@ import xyz.nothing.yaldaitems.data.YaldaWorldData;
 
 import java.io.IOException;
 
-public class GreetingListener implements ServerPlayerEvents.Join{
+public class GreetingListener implements ServerPlayerEvents.Join {
     private final static Logger LOGGER = LoggerFactory.getLogger(YaldaItems.MOD_ID);
 
     @Override
     public void onJoin(@NonNull ServerPlayer player) {
-        try (ServerLevel level = player.level()) {
-            MinecraftServer server = level.getServer();
-            YaldaWorldData data = YaldaWorldData.get(server);
-            if (data.isGreeted()) {
-                return;
-            }
-            player.sendSystemMessage(Component.literal("Yalda Mobarak!"));
-            data.setGreeted(true);
-        } catch (IOException e) {
-            LOGGER.error("Failed to send greeting", e);
+        ServerLevel level = player.level();
+        MinecraftServer server = level.getServer();
+        YaldaWorldData data = YaldaWorldData.get(server);
+        if (data.isGreeted()) {
+            return;
         }
-        ;
+        player.sendSystemMessage(Component.literal("Yalda Mobarak!"));
+        if (server.isRunning()) {
+            data.setGreeted(true);
+        }
+
     }
 }

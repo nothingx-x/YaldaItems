@@ -5,6 +5,7 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.animal.golem.SnowGolem;
 import net.minecraft.world.entity.animal.polarbear.PolarBear;
 import net.minecraft.world.entity.player.Player;
 import org.spongepowered.asm.mixin.Mixin;
@@ -21,10 +22,14 @@ public class EntityAttackDamageMixin {
     private float increaseDamage(float damage, ServerLevel level,
                                  DamageSource source) {
         LivingEntity self = (LivingEntity) (Object) this;
-        if (source.getEntity() instanceof PolarBear
-                && self instanceof Player) {
+        if (!(self instanceof Player)) {
+            return damage;
+        }
+
+        if (source.getEntity() instanceof PolarBear) {
             return damage * 1.2f;
         }
+
         return damage;
     }
 }
