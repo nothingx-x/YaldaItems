@@ -8,6 +8,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import xyz.nothing.yaldaitems.YaldaComponents;
 import xyz.nothing.yaldaitems.YaldaItems;
+import xyz.nothing.yaldaitems.core.YaldaItem;
 import xyz.nothing.yaldaitems.core.mechanic.Mechanic;
 import xyz.nothing.yaldaitems.item.mechanic.ItemFinishUseMechanicFabric;
 import xyz.nothing.yaldaitems.item.mechanic.ItemUseMechanicFabric;
@@ -15,6 +16,7 @@ import xyz.nothing.yaldaitems.item.mechanic.ItemUseMechanicFabric;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
+import java.util.function.Function;
 
 public class YaldaItemFabricImpl implements YaldaItemFabric {
     protected final String internalName;
@@ -23,6 +25,7 @@ public class YaldaItemFabricImpl implements YaldaItemFabric {
     protected ResourceKey<Item> itemKey;
     protected List<Mechanic> mechanics = new ArrayList<>();
     protected List<ItemUseMechanicFabric> itemUseMechanicFabrics = new ArrayList<>();
+    protected Function<YaldaItem<Item>, Item> delegate;
 
     public YaldaItemFabricImpl(String internalName) {
         this.internalName = internalName;
@@ -70,6 +73,11 @@ public class YaldaItemFabricImpl implements YaldaItemFabric {
     }
 
     @Override
+    public void setDelegateConstructor(Function<YaldaItem<Item>, Item> delegate) {
+        this.delegate = delegate;
+    }
+
+    @Override
     public void setup() {
         getMechanics().sort(Comparator
                 .comparingInt(mechanic -> ((Mechanic)mechanic).getPriority().ordinal())
@@ -84,6 +92,10 @@ public class YaldaItemFabricImpl implements YaldaItemFabric {
 
     @Override
     public Item createItem() {
+        if (delegate != null) {
+            return delegate.apply(this);
+        }
+
         Item.Properties properties = new Item.Properties();
 
         properties.stacksTo(getMaxStackSize());

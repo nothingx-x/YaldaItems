@@ -4,18 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Add license">
+    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Refactor mechanics to have constant id. move YaldaItemFabric logic into impl">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/AbstractMechanic.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/mechanic/AbstractMechanic.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/ItemFinishUseMechanic.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/mechanic/ItemFinishUseMechanic.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/ItemUseMechanic.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/mechanic/ItemUseMechanic.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/Mechanic.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/mechanic/Mechanic.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/YaldaItem.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/YaldaItem.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/YaldaItemFabric.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/YaldaItemFabric.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/YaldaItems.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/YaldaItems.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/YaldaItemFabricImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/YaldaItemFabricImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/mechanic/ItemFinishUseMechanicFabric.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/mechanic/ItemFinishUseMechanicFabric.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/mechanic/ItemUseMechanicFabric.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/mechanic/ItemUseMechanicFabric.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/manager/ItemManagerImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/manager/ItemManagerImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/builtin/anar/Anar.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/builtin/anar/Anar.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -443,7 +437,9 @@
     <MESSAGE value="Add basic item code" />
     <MESSAGE value="Implement ItemFinishUseMechanic" />
     <MESSAGE value="Add license" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add license" />
+    <MESSAGE value="Refactor mechanics to have constant id. move YaldaItemFabric logic into impl" />
+    <MESSAGE value="Refactor mechanics to have constant id. move YaldaItemFabric logic into impl" />
+    <option name="LAST_COMMIT_MESSAGE" value="Refactor mechanics to have constant id. move YaldaItemFabric logic into impl" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
