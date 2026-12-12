@@ -11,5 +11,6 @@ public interface YaldaItem<T> {
     void setMaxStackSize(int maxStackSize);
     List<Mechanic> getMechanics();
     void addMechanic(Mechanic mechanic);
-    T createItemStack();
+    T createItem();
+    void setup();
 }

@@ -1,17 +1,16 @@
 package xyz.nothing.yaldaitems.manager;
 
 
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.fabricmc.fabric.api.event.player.UseItemCallback;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.core.registries.Registries;
-import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.InteractionResult;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import xyz.nothing.yaldaitems.YaldaComponents;
-import xyz.nothing.yaldaitems.YaldaItems;
 import xyz.nothing.yaldaitems.core.ItemManager;
 import xyz.nothing.yaldaitems.core.Mechanic;
 import xyz.nothing.yaldaitems.event.ItemFinishUsingCallback;
@@ -27,7 +26,11 @@ public class ItemManagerImpl implements ItemManager<ItemStack, Item> {
 
     public void initialize() {
         for (YaldaItemFabric item : itemRegistry.all()) {
-            Registry.register(BuiltInRegistries.ITEM, item.itemKey(), item.createItemStack());
+            Item itemStack = item.createItem();
+            Registry.register(BuiltInRegistries.ITEM, item.itemKey(), itemStack);
+            CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS).register(output -> {
+                output.accept(itemStack);
+            });
         }
 
         UseItemCallback.EVENT.register((player, level, hand) -> {
@@ -47,6 +50,18 @@ public class ItemManagerImpl implements ItemManager<ItemStack, Item> {
         });
 
         ItemFinishUsingCallback.EVENT.register((player, stack) -> {
+            ItemStack itemStack = stack;
+            if (itemStack == null || itemStack.is(Items.AIR)) {
+                return InteractionResult.PASS;
+            }
+
+            YaldaItemFabric yaldaItem = findYaldaItem(itemStack);
+            if (yaldaItem == null) {
+                return InteractionResult.PASS;
+            }
+
+            yaldaItem.handleFinishUse(new Mechanic.Ctx<>(player, itemStack.getItem()));
+
             return InteractionResult.PASS;
         });
     }

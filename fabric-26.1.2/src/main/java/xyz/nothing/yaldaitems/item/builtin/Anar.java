@@ -9,7 +9,7 @@ public class Anar implements Builder<YaldaItemFabric> {
     @Override
     public YaldaItemFabric build() {
         YaldaItemFabric item = new YaldaItemFabricImpl("anar");
-        item.setDisplayName("&cAnar");
+        item.setDisplayName("§cAnar");
         return item;
     }
 }

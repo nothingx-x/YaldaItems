@@ -11,7 +11,7 @@ import xyz.nothing.yaldaitems.listener.GreetingListener;
 import xyz.nothing.yaldaitems.listener.WorldListener;
 import xyz.nothing.yaldaitems.manager.ItemManagerImpl;
 import xyz.nothing.yaldaitems.registry.ItemRegistry;
-
+import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 public class YaldaItems implements ModInitializer {
     public static final String MOD_ID = "yalda-items";
 
