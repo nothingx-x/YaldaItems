@@ -11,7 +11,6 @@ import xyz.nothing.yaldaitems.listener.GreetingListener;
 import xyz.nothing.yaldaitems.listener.WorldListener;
 import xyz.nothing.yaldaitems.manager.ItemManagerImpl;
 import xyz.nothing.yaldaitems.registry.ItemRegistry;
-import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 public class YaldaItems implements ModInitializer {
     public static final String MOD_ID = "yalda-items";
 
@@ -31,9 +30,6 @@ public class YaldaItems implements ModInitializer {
         ItemManagerImpl itemManager = new ItemManagerImpl(itemRegistry);
 
         itemRegistry.register(new Anar().build());
-        // ItemGroup.modifyEntriesEvent(CreativeModeTabs.INGREDIENTS).register(entries -> {
-        // entries.add(ModItems.MY_CUSTOM_ITEM);
-        // });
 
         YaldaComponents.initialize();
         itemManager.initialize();
