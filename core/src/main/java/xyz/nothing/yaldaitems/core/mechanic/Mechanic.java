@@ -1,5 +1,7 @@
-package xyz.nothing.yaldaitems.core;
+package xyz.nothing.yaldaitems.core.mechanic;
 
+
+import xyz.nothing.yaldaitems.core.Priority;
 
 public interface Mechanic {
     String getId();

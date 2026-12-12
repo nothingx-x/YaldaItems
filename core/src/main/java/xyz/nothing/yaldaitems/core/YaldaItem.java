@@ -1,6 +1,8 @@
 package xyz.nothing.yaldaitems.core;
 
 
+import xyz.nothing.yaldaitems.core.mechanic.Mechanic;
+
 import java.util.List;
 
 public interface YaldaItem<T> {

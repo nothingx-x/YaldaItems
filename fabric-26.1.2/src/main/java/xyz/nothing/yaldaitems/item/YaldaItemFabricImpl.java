@@ -1,15 +1,14 @@
 package xyz.nothing.yaldaitems.item;
 
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
 import xyz.nothing.yaldaitems.YaldaComponents;
 import xyz.nothing.yaldaitems.YaldaItems;
-import xyz.nothing.yaldaitems.core.ItemFinishUseMechanic;
-import xyz.nothing.yaldaitems.core.Mechanic;
-import xyz.nothing.yaldaitems.core.YaldaItem;
+import xyz.nothing.yaldaitems.core.mechanic.Mechanic;
 import xyz.nothing.yaldaitems.item.mechanic.ItemFinishUseMechanicFabric;
 import xyz.nothing.yaldaitems.item.mechanic.ItemUseMechanicFabric;
 
@@ -52,7 +51,7 @@ public class YaldaItemFabricImpl implements YaldaItemFabric {
 
     @Override
     public void setMaxStackSize(int maxStackSize) {
-
+        this.maxStackSize = maxStackSize;
     }
 
     @Override
@@ -73,13 +72,28 @@ public class YaldaItemFabricImpl implements YaldaItemFabric {
     @Override
     public void setup() {
         getMechanics().sort(Comparator
-                .comparingInt(mechanic -> mechanic.getPriority().ordinal())
+                .comparingInt(mechanic -> ((Mechanic)mechanic).getPriority().ordinal())
+                .thenComparing(mechanic-> ((Mechanic)mechanic).getId())
         );
 
         itemUseMechanicFabrics = getMechanics().stream()
                 .filter(mechanic -> mechanic instanceof ItemUseMechanicFabric)
                 .map(mechanic -> (ItemUseMechanicFabric) mechanic)
                 .toList();
+    }
+
+    @Override
+    public Item createItem() {
+        Item.Properties properties = new Item.Properties();
+
+        properties.stacksTo(getMaxStackSize());
+        properties.component(YaldaComponents.ITEM_INTERNAL_NAME, getInternalName());
+        properties.component(DataComponents.CUSTOM_NAME, Component.literal(getDisplayName()));
+        properties.setId(itemKey());
+
+        Item item = new Item(properties);
+
+        return item;
     }
 
     @Override
@@ -90,5 +104,19 @@ public class YaldaItemFabricImpl implements YaldaItemFabric {
     @Override
     public List<ItemFinishUseMechanicFabric> getItemFinishUseMechanic() {
         return List.of();
+    }
+
+    @Override
+    public void handleUse(Mechanic.Ctx<Player, Item> ctx) {
+        for (ItemUseMechanicFabric mechanic : getItemUseMechanic()) {
+            mechanic.onUse(ctx);
+        }
+    }
+
+    @Override
+    public void handleFinishUse(Mechanic.Ctx<Player, Item> ctx) {
+        for (ItemFinishUseMechanicFabric mechanic : getItemFinishUseMechanic()) {
+            mechanic.onFinishUse(ctx);
+        }
     }
 }

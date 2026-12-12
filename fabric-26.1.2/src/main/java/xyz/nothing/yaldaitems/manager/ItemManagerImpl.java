@@ -15,7 +15,7 @@ import org.slf4j.LoggerFactory;
 import xyz.nothing.yaldaitems.YaldaComponents;
 import xyz.nothing.yaldaitems.YaldaItems;
 import xyz.nothing.yaldaitems.core.ItemManager;
-import xyz.nothing.yaldaitems.core.Mechanic;
+import xyz.nothing.yaldaitems.core.mechanic.Mechanic;
 import xyz.nothing.yaldaitems.event.ItemFinishUsingCallback;
 import xyz.nothing.yaldaitems.item.YaldaItemFabric;
 import xyz.nothing.yaldaitems.registry.ItemRegistry;
