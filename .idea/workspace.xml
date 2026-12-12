@@ -4,15 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Add basic item anar">
-      <change afterPath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/ItemFinishUseMechanic.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/mechanic/ItemFinishUseMechanicFabric.java" afterDir="false" />
+    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Add license">
+      <change afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/builtin/anar/AnarUseMechanic.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/YaldaItem.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/YaldaItem.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/ItemUseMechanic.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/ItemUseMechanic.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/YaldaItems.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/YaldaItems.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/YaldaItemFabric.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/YaldaItemFabric.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/YaldaItemFabricImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/YaldaItemFabricImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/builtin/Anar.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/builtin/Anar.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/builtin/Anar.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/builtin/anar/Anar.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/manager/ItemManagerImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/manager/ItemManagerImpl.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -71,13 +69,18 @@
       <list>
         <option value="Enum" />
         <option value="Record" />
-        <option value="Class" />
         <option value="Interface" />
+        <option value="Class" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="JsbtTreeLayoutManager">
+    <layout place="tools.popupGrunt">
+      <scroll-view-position x="0" y="0" />
+    </layout>
   </component>
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="CurrentFile" />
@@ -434,7 +437,9 @@
     <MESSAGE value="Add new mixin for game modification, Add yalda item impl, Add item registry. Add item manager implementation" />
     <MESSAGE value="Add basic item code" />
     <MESSAGE value="Add basic item code" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add basic item code" />
+    <MESSAGE value="Implement ItemFinishUseMechanic" />
+    <MESSAGE value="Add license" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add license" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

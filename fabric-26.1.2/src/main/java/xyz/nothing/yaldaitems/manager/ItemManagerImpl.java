@@ -10,7 +10,10 @@ import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import xyz.nothing.yaldaitems.YaldaComponents;
+import xyz.nothing.yaldaitems.YaldaItems;
 import xyz.nothing.yaldaitems.core.ItemManager;
 import xyz.nothing.yaldaitems.core.Mechanic;
 import xyz.nothing.yaldaitems.event.ItemFinishUsingCallback;
@@ -18,6 +21,7 @@ import xyz.nothing.yaldaitems.item.YaldaItemFabric;
 import xyz.nothing.yaldaitems.registry.ItemRegistry;
 
 public class ItemManagerImpl implements ItemManager<ItemStack, Item> {
+    private static final Logger LOGGER = LoggerFactory.getLogger(YaldaItems.MOD_ID);
     private final ItemRegistry itemRegistry;
 
     public ItemManagerImpl(ItemRegistry itemRegistry) {
@@ -26,6 +30,8 @@ public class ItemManagerImpl implements ItemManager<ItemStack, Item> {
 
     public void initialize() {
         for (YaldaItemFabric item : itemRegistry.all()) {
+            LOGGER.info("Registering item: {}", item.getInternalName());
+            item.setup();
             Item itemStack = item.createItem();
             Registry.register(BuiltInRegistries.ITEM, item.itemKey(), itemStack);
             CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS).register(output -> {
@@ -34,6 +40,10 @@ public class ItemManagerImpl implements ItemManager<ItemStack, Item> {
         }
 
         UseItemCallback.EVENT.register((player, level, hand) -> {
+            if (level.isClientSide()) {
+                return InteractionResult.PASS;
+            }
+
             ItemStack itemStack = player.getActiveItem();
             if (itemStack == null || itemStack.is(Items.AIR)) {
                 return InteractionResult.PASS;
@@ -69,9 +79,11 @@ public class ItemManagerImpl implements ItemManager<ItemStack, Item> {
     @Override
     public YaldaItemFabric findYaldaItem(ItemStack itemStack) {
         String internalName = itemStack.get(YaldaComponents.ITEM_INTERNAL_NAME);
+
         if (internalName == null) {
             return null;
         }
+
 
         return itemRegistry.getItem(internalName);
     }

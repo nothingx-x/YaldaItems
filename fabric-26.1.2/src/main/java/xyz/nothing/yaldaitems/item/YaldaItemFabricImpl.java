@@ -77,7 +77,7 @@ public class YaldaItemFabricImpl implements YaldaItemFabric {
         );
 
         itemUseMechanicFabrics = getMechanics().stream()
-                .filter(mechanic -> mechanic instanceof ItemFinishUseMechanicFabric)
+                .filter(mechanic -> mechanic instanceof ItemUseMechanicFabric)
                 .map(mechanic -> (ItemUseMechanicFabric) mechanic)
                 .toList();
     }

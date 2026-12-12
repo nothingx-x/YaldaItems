@@ -1,4 +1,4 @@
-package xyz.nothing.yaldaitems.item.builtin;
+package xyz.nothing.yaldaitems.item.builtin.anar;
 
 
 import xyz.nothing.yaldaitems.core.Builder;
@@ -10,6 +10,7 @@ public class Anar implements Builder<YaldaItemFabric> {
     public YaldaItemFabric build() {
         YaldaItemFabric item = new YaldaItemFabricImpl("anar");
         item.setDisplayName("§cAnar");
+        item.addMechanic(new AnarUseMechanic());
         return item;
     }
 }

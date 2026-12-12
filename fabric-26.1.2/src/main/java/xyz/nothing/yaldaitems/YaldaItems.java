@@ -6,7 +6,7 @@ import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import xyz.nothing.yaldaitems.item.builtin.Anar;
+import xyz.nothing.yaldaitems.item.builtin.anar.Anar;
 import xyz.nothing.yaldaitems.listener.GreetingListener;
 import xyz.nothing.yaldaitems.listener.WorldListener;
 import xyz.nothing.yaldaitems.manager.ItemManagerImpl;
