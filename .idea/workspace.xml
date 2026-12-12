@@ -4,12 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Refactor mechanics to have constant id. move YaldaItemFabric logic into impl">
+    <list default="true" id="f090b8a3-51ca-4758-8af6-4985ab986617" name="Changes" comment="Add delegate constructor pattern and loottable to mobs">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/YaldaItem.java" beforeDir="false" afterPath="$PROJECT_DIR$/core/src/main/java/xyz/nothing/yaldaitems/core/YaldaItem.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/YaldaItems.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/YaldaItems.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/YaldaItemFabricImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/YaldaItemFabricImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/builtin/anar/Anar.java" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/java/xyz/nothing/yaldaitems/item/builtin/anar/Anar.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/fabric.mod.json" beforeDir="false" afterPath="$PROJECT_DIR$/fabric-26.1.2/src/main/resources/fabric.mod.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -439,7 +436,9 @@
     <MESSAGE value="Add license" />
     <MESSAGE value="Refactor mechanics to have constant id. move YaldaItemFabric logic into impl" />
     <MESSAGE value="Refactor mechanics to have constant id. move YaldaItemFabric logic into impl" />
-    <option name="LAST_COMMIT_MESSAGE" value="Refactor mechanics to have constant id. move YaldaItemFabric logic into impl" />
+    <MESSAGE value="Add delegate constructor pattern and loottable to mobs" />
+    <MESSAGE value="Add delegate constructor pattern and loottable to mobs" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add delegate constructor pattern and loottable to mobs" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
